@@ -1,0 +1,14 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="referrer" content="no-referrer"><meta name="robots" content="noindex"><meta name="color-scheme" content="dark"><title>Book a call | Rich Made It</title><link rel="stylesheet" href="./style.css"><script type="module" src="./book.js"></script></head>
+<body><main><p class="brand">RICH MADE IT</p><h1>Let’s talk about<br>your music video.</h1><p class="lede">Book a free 10-minute phone call. Send your finished song so I can listen before we talk.</p>
+<form id="booking"><fieldset id="fields" disabled><legend>Book your call</legend>
+<label>Name<input name="name" autocomplete="name" required maxlength="80"></label>
+<label>Email for your confirmation<input name="email" type="email" autocomplete="email" required maxlength="254"></label>
+<label>Callback number<input name="phone" type="tel" autocomplete="tel" required maxlength="32"></label>
+<label>Finished song audio <small>MP3, WAV, M4A, or FLAC • 24 MB max</small><input name="audio" type="file" accept=".mp3,.wav,.m4a,.flac,audio/mpeg,audio/wav,audio/mp4,audio/flac" required></label>
+<label>Choose a time <small>Houston time (Central)</small><select name="start" required><option value="">Loading available times…</option></select></label>
+<label class="check"><input name="consent" type="checkbox" required><span>I can share this song and agree to let Rich Made It use my file and contact details to review my video idea and call me about it. It won't be posted publicly.</span></label>
+<button type="submit">Book my free call</button></fieldset>
+<p id="status" role="status" aria-live="polite"></p><button type="button" id="refresh" hidden>Try loading times again</button></form>
+<section id="confirmation" hidden tabindex="-1"><h2>You’re booked.</h2><p id="confirmedTime"></p><p>Check your email for your confirmation. Rich will call the number you provided.</p><p><a id="reschedule" hidden>Reschedule</a> <a id="cancel" hidden>Cancel</a></p></section>
+</main></body></html>
